@@ -4,6 +4,8 @@
 
 [![license](https://img.shields.io/badge/LICENSE-MIT-green.svg)](LICENSE)
 
+English | [简体中文](README_CN.md)
+
 
 ## Overview
 
